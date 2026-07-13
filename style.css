@@ -1310,3 +1310,309 @@ nav ul{
     0 18px 35px rgba(0,0,0,.18);
 
 }
+
+/*=========================
+  麻雀のゴール
+=========================*/
+
+
+#goal .card{
+
+    background:#fff;
+
+}
+
+
+
+#goal .card img{
+
+    width:120px;
+
+    height:120px;
+
+    object-fit:contain;
+
+}
+
+
+
+
+#goal .card h3{
+
+    color:#55a96b;
+
+}
+
+
+
+
+
+/*=========================
+  麻雀用語辞典
+=========================*/
+
+
+.word-card{
+
+    transition:.3s;
+
+}
+
+
+
+.word-card:hover{
+
+    transform:
+
+    translateY(-8px)
+
+    rotate(-1deg);
+
+}
+
+
+
+
+.word-card img{
+
+    width:100px;
+
+    height:100px;
+
+    object-fit:contain;
+
+}
+
+
+
+
+.word-card .point{
+
+    margin-top:15px;
+
+}
+
+
+
+
+
+/*=========================
+  初心者診断
+=========================*/
+
+
+.diagnosis-box{
+
+
+    max-width:700px;
+
+    margin:50px auto 0;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:30px;
+
+    text-align:center;
+
+    box-shadow:
+
+    0 8px 20px rgba(0,0,0,.08);
+
+
+}
+
+
+
+
+
+.diagnosis-box h3{
+
+
+    color:#55a96b;
+
+    font-size:24px;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+
+
+.diagnosis-btn{
+
+
+    display:block;
+
+    width:100%;
+
+    margin:15px 0;
+
+    padding:18px;
+
+
+    border:none;
+
+    border-radius:25px;
+
+
+    background:#eaf9e8;
+
+
+    font-family:"Yomogi",cursive;
+
+
+    font-size:20px;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+
+.diagnosis-btn:hover{
+
+
+    background:#d3f0ce;
+
+
+    transform:
+
+    translateY(-5px);
+
+
+}
+
+
+
+
+
+#diagnosis-result{
+
+
+    margin-top:30px;
+
+
+    font-size:22px;
+
+
+    color:#ff9b52;
+
+
+    font-weight:bold;
+
+
+    line-height:2;
+
+
+}
+
+
+
+
+
+/*=========================
+  診断結果カード
+=========================*/
+
+
+.result-card{
+
+
+    margin-top:25px;
+
+
+    background:#fff4be;
+
+
+    border-radius:20px;
+
+
+    padding:25px;
+
+
+    animation:
+
+    resultShow .5s ease;
+
+
+}
+
+
+
+
+
+@keyframes resultShow{
+
+
+    from{
+
+
+        opacity:0;
+
+
+        transform:translateY(20px);
+
+
+    }
+
+
+    to{
+
+
+        opacity:1;
+
+
+        transform:translateY(0);
+
+
+    }
+
+
+}
+
+
+
+
+
+/*=========================
+  スマホ対応
+=========================*/
+
+
+@media(max-width:600px){
+
+
+
+.diagnosis-box{
+
+
+    padding:25px 20px;
+
+
+}
+
+
+
+
+.diagnosis-btn{
+
+
+    font-size:17px;
+
+
+}
+
+
+}
